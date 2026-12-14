@@ -1,4 +1,0 @@
-NetworkCase,ValidationItem,ObservedError,Tolerance,Status
-21ComponentNetwork,Component probability normalization,0,1e-12,PASS
-21ComponentNetwork,Local module kernel row normalization,0,9.999999999999999e-12,PASS
-21ComponentNetwork,Final subset distribution normalization,0,9.999999999999999e-12,PASS
