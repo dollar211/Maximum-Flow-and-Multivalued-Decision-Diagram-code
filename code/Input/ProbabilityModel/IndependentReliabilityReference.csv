@@ -1,0 +1,2 @@
+NetworkCase,NComponents,NStructuralTypes,StateSpace,WeightedTransferDP_Reliability_d3_100h,ReferenceNote
+21ComponentNetwork,21,13,10460353203,0.9692358082318493,Exact weighted Transfer DP; no full state enumeration
