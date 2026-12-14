@@ -96,10 +96,10 @@ parameters unless independently calibrated.
 ## Outputs
 
 The main runner writes the following files to `Results/`:
-
-- `21Component_MFDD_Reliability.csv`
-- `21Component_MFDD_Validation.csv`
-- `21Component_MFDD_Workspace.mat`
+- `21Component_SurvivalSignature_ExactStates.csv`
+- `21Component_SurvivalSignature_ReliabilityTypes.csv`
+- `21Component_SurvivalSignature_Summary.csv`
+- `21Component_SurvivalSignature_Workspace.mat`
 
 The folder `Results/21Component_UnifiedBenchmark/` contains the retained
 MFDD-versus-UGF comparison, MFDD repeated-run measurements, summary statistics,
