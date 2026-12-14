@@ -1,0 +1,14 @@
+TypeID,TypeName,ComponentCount,Members
+1,A1,1,A1
+2,A2,1,A2
+3,B1,1,B1
+4,B2,1,B2
+5,X11 pair R1,2,X11a_R1; X11b_R1
+6,X12 pair R1,2,X12a_R1; X12b_R1
+7,X21 pair R1,2,X21a_R1; X21b_R1
+8,X22 pair R1,2,X22a_R1; X22b_R1
+9,X11 pair R2,2,X11a_R2; X11b_R2
+10,X12 pair R2,2,X12a_R2; X12b_R2
+11,X21 pair R2,2,X21a_R2; X21b_R2
+12,X22 pair R2,2,X22a_R2; X22b_R2
+13,C,1,C

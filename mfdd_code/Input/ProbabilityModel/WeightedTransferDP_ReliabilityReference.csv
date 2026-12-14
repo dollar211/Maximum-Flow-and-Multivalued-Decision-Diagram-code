@@ -1,0 +1,2 @@
+NetworkCase,NComponents,NStructuralTypes,StateSpace,Reliability_d3_100h,Runtime_s,MaxKernelRowSumError,FinalSubsetProbabilitySum,FinalSubsetProbabilityError
+21ComponentNetwork,21,13,10460353203,0.9692358082318501,1.9135616,0,1,0
