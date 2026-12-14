@@ -2,15 +2,9 @@
 
 ## Overview
 
-This repository contains the MATLAB implementation and input data for the retained
-21-component B1-F-1R network case. It includes the six-step MFDD construction
+It includes the six-step MFDD construction
 routines, survival-signature extraction utilities, state-scalability validation,
 and the unified MFDD-versus-UGF benchmark results.
-
-The former 13-component and 29-component network-size cases have been removed.
-The labels `R1` and `R2` appearing in component identifiers such as `X11a_R1`
-are internal module names within the retained 21-component network; they are not
-separate experiment cases and must remain unchanged.
 
 ## Software requirements
 
